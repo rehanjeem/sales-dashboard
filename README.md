@@ -1,5 +1,7 @@
 # Sales Dashboard (Demo)
 
+![Screenshot](screenshot.png)
+
 Cleans a sales CSV with pandas and builds an HTML report with key figures and Matplotlib charts.
 
 ## Run it
